@@ -51,9 +51,12 @@ export default function Minicursos() {
                     Minicursos
                   </h2>
                 </div>
-                <p className="max-w-sm text-sm leading-relaxed text-ink/55 sm:text-right">
-                  Conteúdos, instrutores e orientações de inscrição serão apresentados em breve.
-                </p>
+                <div className="sm:text-right">
+                  <p className="max-w-sm text-sm leading-relaxed text-ink/55 sm:text-right">
+                    Conteúdos, instrutores e orientações de inscrição serão apresentados em breve.
+                  </p>
+                  <p className="mt-2 label-mono font-bold text-[#9b7410]">25 VAGAS POR MINICURSO</p>
+                </div>
               </div>
 
               <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
@@ -85,7 +88,7 @@ export default function Minicursos() {
                       <div className="mt-auto flex items-center justify-between border-t border-white/15 pt-5">
                         <span className="inline-flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-[.18em] text-[#efbd20]">
                           <span className="h-1.5 w-1.5 rounded-full bg-[#efbd20]" />
-                          Em breve
+                          25 vagas · Em breve
                         </span>
                         <ArrowUpRight className="h-4 w-4 text-white/35 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#efbd20]" aria-hidden="true" />
                       </div>
