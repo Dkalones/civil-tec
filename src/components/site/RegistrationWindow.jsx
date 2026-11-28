@@ -77,41 +77,52 @@ export default function RegistrationWindow({ compact = false }) {
       </div>
 
       {!isClosed ? (
-        <div className="relative overflow-hidden border-y border-ink/10 bg-[#171816] px-4 py-7 text-white sm:px-10 sm:py-9">
-          <div className="pointer-events-none absolute inset-0 opacity-[0.12] blueprint-grid-dark" aria-hidden="true" />
-          <div className="relative">
-          <div className="mb-6 flex items-center justify-center gap-2"><span className="h-px w-7 bg-[#efbd25]/70" /><p className="label-mono text-[9px] font-semibold uppercase tracking-[0.22em] text-white/65 sm:text-[10px]">
-            {isBefore ? "Contagem regressiva para abertura" : "Tempo restante para se inscrever"}
-          </p><span className="h-px w-7 bg-[#efbd25]/70" /></div>
-          <div className="grid grid-cols-4 gap-2 sm:gap-3" role="timer" aria-label={`${time.days} dias, ${time.hours} horas, ${time.minutes} minutos e ${time.seconds} segundos`}>
-            {[
-              ["DIAS", time.days],
-              ["HORAS", time.hours],
-              ["MIN", time.minutes],
-              ["SEG", time.seconds],
-            ].map(([label, value]) => (
-              <div key={label} className="relative flex min-w-0 flex-col items-center justify-center border border-white/10 bg-white/[0.045] px-1 py-4 text-center sm:py-5">
-                <span className="block font-heading text-3xl font-extrabold tabular-nums leading-none tracking-tight text-white sm:text-5xl md:text-6xl">
-                  {pad(value)}
-                </span>
-                <span className="mt-3 block label-mono text-[7px] font-semibold tracking-[0.13em] text-white/45 sm:text-[9px] sm:tracking-[0.2em]">
-                  {label}
-                </span>
+        <div className="ct-registration-timer relative overflow-hidden border-y border-white/10 bg-[#171816] px-4 py-7 text-white sm:px-10 sm:py-9">
+          <div className="ct-registration-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+          <div className="relative z-10">
+            <div className="ct-registration-heading mb-7 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <span className="h-7 w-7 shrink-0 bg-[#efbd25]" />
+                <p className="label-mono text-[13px] font-medium tracking-[0.2em] text-white/75 sm:text-xl">
+                  CONTAGEM REGRESSIVA
+                </p>
               </div>
-            ))}
-          </div>
-          </div>
-          {isOpen && (
-            <div className="mt-7">
-              <div className="mb-2 flex justify-between text-[9px] label-mono tracking-[0.12em] text-ink-foreground/50">
-                <span>PERÍODO DE INSCRIÇÃO</span>
-                <span>{Math.round(progress)}%</span>
-              </div>
-              <div className="h-1.5 overflow-hidden rounded-full bg-ink-foreground/15">
-                <div className="h-full bg-[#efbd25] transition-[width] duration-1000" style={{ width: `${progress}%` }} />
-              </div>
+              <strong className="label-mono text-sm font-medium tracking-[0.2em] text-[#efbd25] sm:text-xl">
+                {isBefore ? "ABERTURA" : "ENCERRAMENTO"}
+              </strong>
             </div>
-          )}
+            <div className="ct-registration-units grid grid-cols-4 gap-3 sm:gap-5" role="timer" aria-label={`${time.days} dias, ${time.hours} horas, ${time.minutes} minutos e ${time.seconds} segundos`}>
+              {[
+                ["DIAS", time.days],
+                ["HORAS", time.hours],
+                ["MIN", time.minutes],
+                ["SEG", time.seconds],
+              ].map(([label, value]) => (
+                <div key={label} className="ct-registration-unit relative flex min-w-0 flex-col justify-between border border-white/10 bg-[#202120] px-3 py-5 sm:px-5 sm:py-7">
+                  <span className="ct-registration-top-ticks absolute right-4 top-4" aria-hidden="true">Ⅲ</span>
+                  <span className="ct-registration-number block text-center font-heading text-4xl font-medium tabular-nums leading-none tracking-[0.04em] text-white sm:text-6xl md:text-7xl">
+                    {pad(value)}
+                  </span>
+                  <div className="ct-registration-unit-rule mt-6 border-t border-dashed border-white/20 pt-4 text-center">
+                    <span className="label-mono text-[9px] font-medium tracking-[0.2em] text-white/55 sm:text-sm">{label}</span>
+                  </div>
+                  <span className="ct-registration-corner" aria-hidden="true" />
+                </div>
+              ))}
+            </div>
+            {isOpen && (
+              <div className="mt-7">
+                <div className="mb-2 flex justify-between text-[9px] label-mono tracking-[0.12em] text-white/50">
+                  <span>PERÍODO DE INSCRIÇÃO</span>
+                  <span>{Math.round(progress)}%</span>
+                </div>
+                <div className="h-1.5 overflow-hidden bg-white/10">
+                  <div className="h-full bg-[#efbd25] transition-[width] duration-1000" style={{ width: `${progress}%` }} />
+                </div>
+              </div>
+            )}
+          </div>
+          <div className="ct-registration-ruler mt-8" aria-hidden="true"><span /></div>
         </div>
       ) : (
         <div className="border-y border-ink/10 bg-background px-5 py-8 text-center">
