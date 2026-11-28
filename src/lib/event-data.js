@@ -82,7 +82,7 @@ export const FAQ = [
   },
   {
     q: "Há alimentação no local?",
-    a: "O campus tem refeitório e lanchonetes com preços acessíveis. Nos eventos sociais, a comida está incluída na atividade.",
+    a: "O campus conta com refeitório e lanchonetes com preços acessíveis. Também há restaurantes nas proximidades. Nos eventos sociais, a alimentação incluída será informada na descrição de cada atividade.",
   },
   {
     q: "Como funciona o credenciamento?",
@@ -90,7 +90,7 @@ export const FAQ = [
   },
   {
     q: "As vagas de minicurso são garantidas?",
-    a: "Não. Cada minicurso tem de 25 a 40 vagas e a escolha é feita por ordem de chegada no momento do credenciamento, com prioridade para quem tem o plano com minicurso.",
+    a: "Não. Cada minicurso oferece 25 vagas. A escolha é feita por ordem de chegada no momento do credenciamento, com prioridade para quem tem o plano com minicurso.",
   },
   {
     q: "Posso submeter trabalho sem estar inscrito?",
