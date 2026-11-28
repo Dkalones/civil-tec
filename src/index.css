@@ -617,3 +617,89 @@
     translate: 52px 0;
   }
 }
+
+
+/* Contador de inscrições — painel técnico inspirado na referência enviada */
+.ct-registration-timer {
+  border-top: 4px solid #efbd25;
+  background-color: #171816;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+.ct-registration-grid {
+  opacity: .55;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+.ct-registration-heading { min-height: 42px; }
+.ct-registration-unit {
+  min-height: 220px;
+  border-width: 2px;
+  border-color: rgba(255,255,255,.11);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.18);
+}
+.ct-registration-unit::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0;
+  width: 34%; height: 5px;
+  background: #efbd25;
+}
+.ct-registration-unit:last-child::before { width: 100%; }
+.ct-registration-top-ticks {
+  color: rgba(255,255,255,.28);
+  font: 700 18px/1 var(--font-mono);
+  letter-spacing: 4px;
+}
+.ct-registration-number {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 18px rgba(255,255,255,.05);
+}
+.ct-registration-unit-rule { border-top-width: 2px; }
+.ct-registration-corner {
+  position: absolute;
+  right: -1px; bottom: -1px;
+  width: 0; height: 0;
+  border-style: solid;
+  border-width: 0 0 22px 22px;
+  border-color: transparent transparent #efbd25 transparent;
+}
+.ct-registration-ruler {
+  position: relative;
+  height: 42px;
+  border-top: 7px solid rgba(255,255,255,.12);
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.28) 0 2px, transparent 2px 15px);
+  background-position: left 10px;
+  background-size: auto 30px;
+  background-repeat: repeat-x;
+}
+.ct-registration-ruler::after {
+  content: "";
+  position: absolute;
+  right: 0; top: 0;
+  width: 48px; height: 42px;
+  background: #efbd25;
+  clip-path: polygon(100% 0,100% 100%,0 100%);
+}
+@media (max-width: 700px) {
+  .ct-registration-heading { align-items: flex-start; }
+  .ct-registration-heading p { font-size: 10px; letter-spacing: .12em; }
+  .ct-registration-heading strong { font-size: 10px; letter-spacing: .12em; }
+  .ct-registration-unit { min-height: 138px; padding: 14px 5px; }
+  .ct-registration-top-ticks { top: 8px; right: 7px; font-size: 12px; }
+  .ct-registration-number { font-size: clamp(22px, 7vw, 34px); letter-spacing: 0; }
+  .ct-registration-unit-rule { margin-top: 18px; padding-top: 10px; }
+  .ct-registration-unit-rule span { font-size: 7px; letter-spacing: .1em; }
+  .ct-registration-corner { border-width: 0 0 15px 15px; }
+  .ct-registration-ruler { height: 30px; border-top-width: 5px; }
+  .ct-registration-ruler::after { width: 32px; height: 30px; }
+}
+@media (max-width: 390px) {
+  .ct-registration-units { gap: 6px; }
+  .ct-registration-unit { min-height: 126px; }
+}
