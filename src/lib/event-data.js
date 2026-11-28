@@ -82,7 +82,7 @@ export const FAQ = [
   },
   {
     q: "Há alimentação no local?",
-    a: "O campus conta com refeitório e lanchonetes com preços acessíveis. Também há restaurantes nas proximidades. Nos eventos sociais, a alimentação incluída será informada na descrição de cada atividade.",
+    a: "O campus conta com refeitório e lanchonetes com preços acessíveis. Também há restaurantes nas proximidades.",
   },
   {
     q: "Como funciona o credenciamento?",
