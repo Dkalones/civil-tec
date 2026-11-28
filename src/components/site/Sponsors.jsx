@@ -95,7 +95,15 @@ export default function Sponsors() {
                 loading="lazy"
               />
               </div>
-              {Array.from({ length: 8 }).map((_, i) => (
+              <div className="flex min-h-[118px] items-center justify-center border border-ink-foreground/15 bg-white px-5 py-7 transition hover:border-signal/70">
+                <img
+                  src="/brand/uepb-apoiador.jpg"
+                  alt="Universidade Estadual da Paraíba — UEPB"
+                  className="h-auto max-h-[92px] w-full max-w-[260px] object-contain"
+                  loading="lazy"
+                />
+              </div>
+              {Array.from({ length: 7 }).map((_, i) => (
                 <div
                   key={i}
                   className="group flex min-h-[118px] items-center justify-center border border-ink-foreground/15 bg-ink-foreground/[0.04] px-5 py-6 text-center transition hover:border-signal/70 hover:bg-ink-foreground/[0.08]"
