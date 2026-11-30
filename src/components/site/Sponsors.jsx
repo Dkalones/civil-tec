@@ -97,7 +97,7 @@ export default function Sponsors() {
               </div>
               <div className="flex min-h-[118px] items-center justify-center border border-ink-foreground/15 bg-white px-5 py-6">
                 <img
-                  src="/brand/uepb-apoiador.jpg"
+                  src="/brand/uepb-apoiador.webp"
                   alt="Universidade Estadual da Paraíba (UEPB) — apoiadora institucional do CivilTec"
                   className="h-auto max-h-[88px] w-full max-w-[260px] object-contain"
                   loading="eager"
