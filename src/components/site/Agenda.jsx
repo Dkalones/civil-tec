@@ -16,9 +16,8 @@ export default function Agenda({ preview = false }) {
   const [day, setDay] = useState(AGENDA_DAYS[0].id);
   const [type, setType] = useState("todos");
 
-  const items = AGENDA.filter(
-    (item) => item.day === day && (type === "todos" || item.type === type),
-  );
+  const filteredItems = AGENDA.filter((item) => item.day === day && (type === "todos" || item.type === type));
+  const items = preview ? filteredItems.slice(0, 3) : filteredItems;
 
   return (
     <section id="programacao" className="border-t border-ink/10 bg-background">
