@@ -78,7 +78,7 @@ export const FAQ = [
   },
   {
     q: "Posso pedir reembolso?",
-    a: "O pedido de cancelamento com reembolso integral pode ser feito em até 7 dias corridos após a compra, conforme o direito de arrependimento previsto no Código de Defesa do Consumidor. Para solicitar, entre em contato com a organização.",
+    a: "Pela política padrão da Sympla, o comprador pode solicitar o cancelamento e o reembolso em até 7 dias corridos a partir da data da compra. A solicitação deve ser feita diretamente pela conta Sympla, em “Meus Ingressos”, seguindo as orientações da plataforma.",
   },
   {
     q: "Há alimentação no local?",
