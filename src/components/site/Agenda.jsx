@@ -133,7 +133,7 @@ export default function Agenda({ preview = false }) {
             to={preview ? "/programacao" : "/inscricao"}
             className="font-heading text-[12px] font-bold uppercase tracking-[0.12em] text-ink underline decoration-signal decoration-2 underline-offset-4 transition hover:text-ink/60"
           >
-            {preview ? "Ver programação completa" : "Acompanhar programação"}
+            {preview ? "Ver programação completa" : "{preview ? "Ver programação completa" : "Acompanhar programação"}"}
           </Link>
         </div>
       </div>
