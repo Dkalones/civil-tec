@@ -14,11 +14,10 @@ export default function Speakers({ preview = false }) {
           description={preview ? "Conheça alguns dos profissionais que estarão no congresso. Acesse a página de palestrantes para conferir os perfis e novidades." : "Os nomes, perfis e temas das palestras serão divulgados em breve."}
           action={
             <Link
-              to="/"
-              hash="programacao"
+              to="/palestrantes"
               className="label-mono inline-flex items-center gap-2 self-start border-b border-ink/30 pb-1 text-ink transition hover:border-signal hover:text-ink/70 md:self-end"
             >
-              Programação
+              Ver todos os palestrantes
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           }
