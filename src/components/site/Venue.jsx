@@ -1,6 +1,6 @@
 import { lazy, Suspense } from "react";
 import { ClientOnly, Link } from "@tanstack/react-router";
-import { MapPin, ArrowUpRight, MessageCircle } from "lucide-react";
+import { MapPin, ArrowUpRight } from "lucide-react";
 import { Image } from "@/components/ui/image";
 import { EVENT, VENUE_TIPS } from "@/lib/event-data";
 import SectionHeading from "@/components/site/SectionHeading";
@@ -123,16 +123,6 @@ export default function Venue({ preview = false }) {
                 </ul>
               </div>
 
-              <div className="border border-ink/15 bg-card p-5 sm:p-6">
-                <p className="label-mono text-ink/45">Hospedagem e dúvidas</p>
-                <p className="mt-3 text-[14px] leading-relaxed text-ink/70">
-                  Informações complementares sobre hospedagem e orientações aos congressistas serão divulgadas pela organização.
-                </p>
-                <a href={EVENT.whatsappUrl} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-ink px-4 py-2.5 font-heading text-[11.5px] font-bold uppercase tracking-[0.12em] text-ink transition hover:bg-ink hover:text-white">
-                  <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                  Falar com a organização
-                </a>
-              </div>
             </div>
           </div>
         )}
