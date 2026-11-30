@@ -139,7 +139,7 @@ export default function Sponsors({ preview = false }) {
               Falar com a organização
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
-          </div>
+          </div>}
         </div>
       </section>
     </>
