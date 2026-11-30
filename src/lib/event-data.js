@@ -23,7 +23,7 @@ export const EVENT = {
     concrete:
       "https://media.db.com/images/public/6afdc4a9cf978caf479dc410/130f87d26_generated_2a0ef90e.png",
     venue:
-      "https://media.db.com/images/public/6afdc4a9cf978caf479dc410/66846df81_generated_7cc8585f.png",
+      "/assets/civiltec/campus-ccts-araruna.webp",
   },
 };
 
