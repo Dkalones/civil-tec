@@ -41,6 +41,7 @@ export default function Sponsors({ preview = false }) {
               <LogoPlaceholder key={i} />
             ))}
           </div>
+          {preview && <div className="mt-7 flex justify-end"><Link to="/patrocinio" className="inline-flex items-center gap-2 border-b border-ink/40 pb-1 font-mono text-[11px] font-semibold uppercase tracking-[.12em] text-ink hover:border-signal">Saiba como patrocinar <ArrowUpRight className="h-4 w-4" /></Link></div>}
         </div>
       </section>
 
