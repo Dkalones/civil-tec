@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { EVENT } from "@/lib/event-data";
 import SectionHeading from "@/components/site/SectionHeading";
 
@@ -12,16 +13,16 @@ const LogoPlaceholder = ({ label = "Sua marca" }) => (
   </div>
 );
 
-export default function Sponsors() {
+export default function Sponsors({ preview = false }) {
   return (
     <>
-      <section id="patrocinio" className="border-t border-ink/10 bg-background">
-        <div className="mx-auto w-full max-w-[1240px] px-5 py-20 sm:px-8 md:py-24">
+      <section id="patrocinio" className="border-t border-ink/10 bg-concrete/35">
+        <div className="mx-auto w-full max-w-[1240px] px-5 py-14 sm:px-8 md:py-16">
           <SectionHeading
-            index="08"
+            index="02"
             eyebrow="Patrocinadores"
-            title="Marcas que investem em novas ideias."
-            description="Empresas que contribuem para a realização do CivilTec e fortalecem a conexão entre o setor produtivo, a universidade e a engenharia."
+            title="Empresas que tornam o encontro possível."
+            description="Empresas que investem financeiramente na realização do congresso e no fortalecimento da engenharia."
             action={
               EVENT.email ? (
                 <a
@@ -36,7 +37,7 @@ export default function Sponsors() {
           />
 
           <div className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            {Array.from({ length: 7 }).map((_, i) => (
+            {Array.from({ length: preview ? 3 : 7 }).map((_, i) => (
               <LogoPlaceholder key={i} />
             ))}
           </div>
@@ -50,17 +51,17 @@ export default function Sponsors() {
           <div className="absolute bottom-0 left-0 h-1 w-full bg-signal" />
         </div>
 
-        <div className="relative mx-auto w-full max-w-[1240px] px-5 py-20 sm:px-8 md:py-28">
+        <div className="relative mx-auto w-full max-w-[1240px] px-5 py-14 sm:px-8 md:py-16">
           <div className="mb-7 inline-flex items-center gap-3 border border-signal/50 bg-signal/10 px-4 py-2">
             <span className="h-2 w-2 bg-signal" />
             <p className="label-mono text-signal">Apoio institucional e colaboração</p>
           </div>
 
           <SectionHeading
-            index="09"
+            index="03"
             eyebrow="Apoiadores"
-            title="Quem fortalece o CivilTec de outras formas."
-            description="Instituições, entidades, projetos e colaboradores que contribuem com presença, conhecimento, divulgação, estrutura ou apoio institucional. Cada parceria ajuda o evento a acontecer."
+            title="Uma rede que apoia a educação e a engenharia."
+            description="Instituições, entidades, projetos e colaboradores que contribuem com conhecimento, divulgação, estrutura e apoio institucional — sem investimento financeiro."
             tone="dark"
             action={
               EVENT.email ? (
@@ -104,7 +105,7 @@ export default function Sponsors() {
                   decoding="async"
                 />
               </div>
-              {Array.from({ length: 7 }).map((_, i) => (
+              {Array.from({ length: preview ? 2 : 7 }).map((_, i) => (
                 <div
                   key={i}
                   className="group flex min-h-[118px] items-center justify-center border border-ink-foreground/15 bg-ink-foreground/[0.04] px-5 py-6 text-center transition hover:border-signal/70 hover:bg-ink-foreground/[0.08]"
@@ -119,7 +120,7 @@ export default function Sponsors() {
             </div>
           </div>
 
-          <div className="mt-8 flex flex-col items-start justify-between gap-5 border-l-4 border-signal bg-ink-foreground/[0.07] p-6 sm:p-8 md:flex-row md:items-center">
+          {!preview && <div className="mt-8 flex flex-col items-start justify-between gap-5 border-l-4 border-signal bg-ink-foreground/[0.07] p-6 sm:p-8 md:flex-row md:items-center">
             <div className="max-w-2xl">
               <p className="font-heading text-xl font-bold text-ink-foreground sm:text-2xl">
                 Apoiar também é construir conhecimento.
