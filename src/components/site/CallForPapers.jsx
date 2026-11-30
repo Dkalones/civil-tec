@@ -1,4 +1,4 @@
-import { FileText, Download } from "lucide-react";
+import { FileText, Download, ArrowUpRight } from "lucide-react";\nimport { Link } from "@tanstack/react-router";
 import SectionHeading from "@/components/site/SectionHeading";
 
 const DOCUMENTS = [
@@ -16,7 +16,7 @@ const DOCUMENTS = [
   },
 ];
 
-export default function CallForPapers() {
+export default function CallForPapers({ preview = false }) {
   return (
     <section id="submissao" className="relative overflow-hidden border-t border-ink bg-ink">
       <div className="blueprint-grid-dark absolute inset-0 opacity-40" aria-hidden="true" />
@@ -28,7 +28,7 @@ export default function CallForPapers() {
           title="Compartilhe sua pesquisa."
           description="Consulte o edital e acesse os documentos necessários para preparar sua submissão."
         />
-        <div className="mt-12 grid gap-3 sm:grid-cols-3">
+        {preview ? (\n          <div className="mt-8 flex flex-col items-start justify-between gap-5 border border-ink-foreground/20 bg-ink-foreground/[0.05] p-6 sm:flex-row sm:items-center sm:p-8">\n            <div className="flex items-start gap-4">\n              <FileText className="mt-1 h-6 w-6 shrink-0 text-signal" aria-hidden="true" />\n              <div><p className="font-heading text-base font-bold text-white">Edital, modelos e envio de trabalhos</p><p className="mt-1 max-w-xl text-sm leading-relaxed text-white/60">Acesse as orientações e envie seu artigo pela área de submissão.</p></div>\n            </div>\n            <Link to="/submissao" className="inline-flex shrink-0 items-center gap-2 bg-signal px-5 py-3 font-mono text-[11px] font-bold uppercase tracking-wider text-ink transition hover:brightness-110">Acessar submissão <ArrowUpRight className="h-4 w-4" /></Link>\n          </div>\n        ) : <div className="mt-12 grid gap-3 sm:grid-cols-3">
           {DOCUMENTS.map((document) => (
             <a
               key={document.label}
