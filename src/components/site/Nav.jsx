@@ -8,8 +8,6 @@ const LINKS = [
   { label: "Sobre", to: "/sobre" },
   { label: "Palestrantes", to: "/palestrantes" },
   { label: "Programação", to: "/programacao" },
-  { label: "Minicursos", to: "/minicursos" },
-  { label: "Certificados", to: "/certificados" },
   { label: "Submissão", to: "/submissao" },
   { label: "Inscrições", to: "/inscricao" },
   { label: "Local", to: "/local" },
