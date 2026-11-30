@@ -17,10 +17,10 @@ function Home() {
       <main>
         <Hero />
         <About />
-        <Sponsors />
-        <Speakers />
-        <Agenda />
-        <CallForPapers />
+        <Sponsors preview />
+        <Speakers preview />
+        <Agenda preview />
+        <CallForPapers preview />
         <Tickets />
         <Venue />
         <Faq />
