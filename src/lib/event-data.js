@@ -78,7 +78,7 @@ export const FAQ = [
   },
   {
     q: "Posso pedir reembolso?",
-    a: "Cancelamentos até 15 dias antes da abertura têm reembolso integral. Depois desse prazo, a inscrição pode ser transferida para outra pessoa até 48 horas antes do evento.",
+    a: "O pedido de cancelamento com reembolso integral pode ser feito em até 7 dias corridos após a compra, conforme o direito de arrependimento previsto no Código de Defesa do Consumidor. Para solicitar, entre em contato com a organização.",
   },
   {
     q: "Há alimentação no local?",
