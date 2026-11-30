@@ -703,3 +703,128 @@
   .ct-registration-units { gap: 6px; }
   .ct-registration-unit { min-height: 126px; }
 }
+
+
+/* =========================================================
+   CIVILTEC — acabamento responsivo para celulares e tablets
+   ========================================================= */
+html, body, #root { width: 100%; min-width: 0; }
+body { overflow-x: clip; }
+img, video, svg { max-width: 100%; }
+button, a { -webkit-tap-highlight-color: transparent; }
+input, textarea, select, button { font: inherit; }
+@media (max-width: 1024px) {
+  .ct-hero-inner { width: min(100% - 48px, 760px); }
+  .ct-hero-copy { max-width: 100%; }
+}
+@media (max-width: 700px) {
+  /* Abertura: texto primeiro, arte e cartões em fluxo natural */
+  .ct-hero { min-height: 0; height: auto; }
+  .ct-hero-inner {
+    display: flex;
+    min-height: 0;
+    height: auto;
+    width: calc(100% - 32px);
+    flex-direction: column;
+    padding: 82px 0 34px;
+    gap: 8px;
+  }
+  .ct-hero-copy { width: 100%; max-width: none; min-width: 0; gap: 16px; }
+  .ct-hero-copy h1 { font-size: clamp(35px, 10vw, 52px); overflow-wrap: anywhere; }
+  .ct-intro { max-width: 100%; }
+  .ct-primary-cards { display: grid; grid-template-columns: minmax(0,1fr); }
+  .ct-date-card, .ct-place-card { min-width: 0; }
+  .ct-date-layout, .ct-place-layout { min-width: 0; }
+  .ct-place-layout b { white-space: normal; }
+  .ct-calendar { flex: 0 0 auto; }
+  .ct-countdown { width: 100%; max-width: none; min-width: 0; }
+  .ct-countdown-values { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .ct-countdown-values > div { min-width: 0; }
+  .ct-countdown-values b { font-size: clamp(23px, 7.8vw, 34px); }
+  .ct-countdown-values span { font-size: 7px; letter-spacing: .08em; }
+  .ct-hero-actions { display: grid; grid-template-columns: minmax(0,1fr); }
+  .ct-cta-primary, .ct-cta-secondary { width: 100%; min-height: 48px; box-sizing: border-box; }
+
+  /* A ilustração deixa de ficar por trás dos cartões laterais */
+  .ct-hero-art {
+    position: relative;
+    inset: auto;
+    display: flex;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+    overflow: visible;
+  }
+  .ct-hero-artwork {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.28 / 1;
+    overflow: hidden;
+  }
+  .ct-hero-artwork img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transform: none !important;
+    translate: none !important;
+  }
+  .ct-hero-art .ct-side-details {
+    position: relative;
+    inset: auto !important;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 8px !important;
+    width: 100%;
+    margin: 0;
+  }
+  .ct-hero-art .ct-side-card {
+    min-width: 0;
+    min-height: 112px;
+    padding: 9px;
+  }
+  .ct-hero-art .ct-side-card .ct-card-label { font-size: 8px; letter-spacing: .12em; }
+  .ct-hero-art .ct-side-card .ct-side-footer { font-size: 10px; }
+  .ct-hero-art .ct-seal { display: none; }
+
+  /* Seções e componentes */
+  section[id], div[id] { scroll-margin-top: 72px; }
+  .label-mono { letter-spacing: .16em; }
+  .ct-primary-cards, .grid { min-width: 0; }
+  .ct-hero, main, section { max-width: 100%; }
+  .ct-hero-actions a { justify-content: center; }
+  #patrocinio .grid, #apoiadores .grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #patrocinio article, #apoiadores article { min-width: 0; }
+  #apoiadores img { max-width: 100%; }
+  a, button { touch-action: manipulation; }
+  input, textarea, select { max-width: 100%; }
+}
+@media (max-width: 420px) {
+  .ct-hero-inner { width: calc(100% - 28px); padding-top: 78px; }
+  .ct-eyebrow p { max-width: 230px; line-height: 1.5; }
+  .ct-date-layout { align-items: center; }
+  .ct-date-range { font-size: 38px; }
+  .ct-calendar { grid-template-columns: repeat(2,38px); }
+  .ct-calendar > div { width: 38px; min-height: 42px; padding: 4px; }
+  .ct-calendar b { font-size: 16px; }
+  .ct-place-layout b { font-size: 15px; }
+  .ct-radar svg { width: 62px; height: 50px; }
+  .ct-hero-art .ct-side-card { min-height: 104px; padding: 8px; }
+  .ct-hero-art .ct-side-card .ct-micro-label { font-size: 6px; letter-spacing: .04em; }
+}
+@media (max-width: 360px) {
+  .ct-hero-copy h1 { font-size: 34px; }
+  .ct-calendar { grid-template-columns: repeat(2,34px); }
+  .ct-calendar > div { width: 34px; }
+  .ct-countdown-heading { flex-wrap: wrap; }
+  .ct-countdown-values b { font-size: 22px; }
+  .ct-hero-art .ct-side-details { grid-template-columns: minmax(0,1fr); }
+  .ct-hero-art .ct-side-card { min-height: 0; }
+}
