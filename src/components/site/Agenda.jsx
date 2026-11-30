@@ -12,7 +12,7 @@ const BADGE = {
   social: "bg-concrete text-ink/70",
 };
 
-export default function Agenda() {
+export default function Agenda({ preview = false }) {
   const [day, setDay] = useState(AGENDA_DAYS[0].id);
   const [type, setType] = useState("todos");
 
@@ -27,7 +27,7 @@ export default function Agenda() {
           index="04"
           eyebrow="Programação"
           title="Quatro dias de encontro e conhecimento."
-          description="A programação completa, com horários e atividades, será divulgada em breve."
+          description={preview ? "Uma prévia das atividades previstas para o congresso. Consulte a página completa para acompanhar a programação e os horários." : "A programação completa, com horários e atividades, será divulgada em breve."}
         />
 
         <div
@@ -130,10 +130,10 @@ export default function Agenda() {
             Programação detalhada em preparação.
           </p>
           <Link
-            to="/inscricao"
+            to={preview ? "/programacao" : "/inscricao"}
             className="font-heading text-[12px] font-bold uppercase tracking-[0.12em] text-ink underline decoration-signal decoration-2 underline-offset-4 transition hover:text-ink/60"
           >
-            Acompanhar programação
+            {preview ? "Ver programação completa" : "Acompanhar programação"}
           </Link>
         </div>
       </div>
