@@ -27,7 +27,7 @@ export default function Speakers() {
           <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5 lg:grid-cols-4">
             {SPEAKERS.map((speaker) => (
               <article key={speaker.id} className="overflow-hidden border border-ink/15 bg-card">
-                <img src="/brand/speaker-placeholder.webp" alt="Silhueta ilustrativa para foto do palestrante" className="aspect-[4/4.5] w-full object-cover" />
+                <img src="/brand/speaker-placeholder.svg" alt="Silhueta ilustrativa para foto do palestrante" className="aspect-[4/4.5] w-full object-cover" loading="eager" decoding="async" />
                 <div className="p-5">
                 <p className="font-heading text-lg font-bold text-ink">{speaker.name}</p>
                 <p className="mt-2 text-sm text-ink/60">{speaker.org}</p>
@@ -44,11 +44,11 @@ export default function Speakers() {
             </div>
             <div className="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5">
               {[1, 2, 3].map((item) => (
-                <article key={item} className="overflow-hidden border border-white/15 bg-[#171715]/85 backdrop-blur-sm">
-                  <img src="/brand/speaker-placeholder.webp" alt="Silhueta ilustrativa de um futuro palestrante" className="aspect-[4/4.5] w-full object-cover" />
-                  <div className="p-4 text-center">
-                    <p className="label-mono text-ink/45">Palestrante {String(item).padStart(2, "0")}</p>
-                    <p className="mt-2 text-sm font-semibold text-ink/75">Em breve</p>
+                <article key={item} className="overflow-hidden border border-ink/15 bg-[#171715] shadow-sm">
+                  <img src="/brand/speaker-placeholder.svg" alt="Silhueta ilustrativa de um futuro palestrante" className="aspect-[4/4.5] w-full object-cover" />
+                  <div className="bg-[#171715] p-4 text-center">
+                    <p className="label-mono text-signal">Palestrante {String(item).padStart(2, "0")}</p>
+                    <p className="mt-2 text-sm font-semibold text-white">Em breve</p>
                   </div>
                 </article>
               ))}
