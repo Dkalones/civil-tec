@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { SPEAKERS } from "@/lib/event-data";
 import SectionHeading from "@/components/site/SectionHeading";
 
-export default function Speakers() {
+export default function Speakers({ preview = false }) {
   return (
     <section id="palestrantes" className="border-t border-ink/10 bg-concrete/45">
       <div className="mx-auto w-full max-w-[1240px] px-5 py-20 sm:px-8 md:py-28">
@@ -11,7 +11,7 @@ export default function Speakers() {
           index="03"
           eyebrow="Palestrantes"
           title="Quem sobe ao palco do CivilTec."
-          description="Os nomes, perfis e temas das palestras serão divulgados em breve."
+          description={preview ? "Conheça alguns dos profissionais que estarão no congresso. Acesse a página de palestrantes para conferir os perfis e novidades." : "Os nomes, perfis e temas das palestras serão divulgados em breve."}
           action={
             <Link
               to="/"
@@ -25,7 +25,7 @@ export default function Speakers() {
         />
         {SPEAKERS.length > 0 ? (
           <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5 lg:grid-cols-4">
-            {SPEAKERS.map((speaker) => (
+            {(preview ? SPEAKERS.slice(0, 3) : SPEAKERS).map((speaker) => (
               <article key={speaker.id} className="overflow-hidden border border-ink/15 bg-card">
                 <img src="/brand/speaker-placeholder.svg" alt="Silhueta ilustrativa para foto do palestrante" className="aspect-[4/4.5] w-full object-cover" loading="eager" decoding="async" />
                 <div className="p-5">
@@ -43,7 +43,7 @@ export default function Speakers() {
               <p className="mt-2 text-sm text-ink/55">As fotos e informações oficiais serão adicionadas em breve.</p>
             </div>
             <div className="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5">
-              {[1, 2, 3].map((item) => (
+              {(preview ? [1, 2] : [1, 2, 3]).map((item) => (
                 <article key={item} className="overflow-hidden border border-ink/15 bg-[#171715] shadow-sm">
                   <img src="/brand/speaker-placeholder.svg" alt="Silhueta ilustrativa de um futuro palestrante" className="aspect-[4/4.5] w-full object-cover" />
                   <div className="bg-[#171715] p-4 text-center">
