@@ -24,7 +24,7 @@ export default function Venue({ preview = false }) {
               <Image
                 src={EVENT.images.venue}
                 alt="Vista do Campus VIII da UEPB, em Araruna, com o bloco acadêmico e a área externa do campus"
-                className="aspect-[16/10] w-full object-cover sm:aspect-[16/9] lg:aspect-[5/4]"
+                className="aspect-[185/100] w-full object-cover"
                 fittingType="fill"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-5 pb-5 pt-16 sm:px-7 sm:pb-7">
@@ -76,7 +76,7 @@ export default function Venue({ preview = false }) {
                 <Image
                   src={EVENT.images.venue}
                   alt="Vista do Campus VIII da UEPB, em Araruna, com o bloco acadêmico e a área externa do campus"
-                  className="aspect-[16/10] w-full object-cover sm:aspect-[16/9] lg:aspect-[5/4]"
+                  className="aspect-[185/100] w-full object-cover"
                   fittingType="fill"
                 />
                 <span className="label-mono absolute left-3 top-3 bg-ink px-3 py-2 text-white/85">
