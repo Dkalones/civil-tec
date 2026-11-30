@@ -1,7 +1,6 @@
 import { lazy, Suspense } from "react";
 import { ClientOnly, Link } from "@tanstack/react-router";
 import { MapPin, ArrowUpRight } from "lucide-react";
-import { Image } from "@/components/ui/image";
 import { EVENT, VENUE_TIPS } from "@/lib/event-data";
 import SectionHeading from "@/components/site/SectionHeading";
 
@@ -20,16 +19,15 @@ export default function Venue({ preview = false }) {
 
         {preview ? (
           <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:items-stretch lg:gap-8">
-            <div className="relative overflow-hidden border border-ink/15 bg-concrete lg:col-span-7">
-              <Image
-                src={EVENT.images.venue}
-                alt="Vista do Campus VIII da UEPB, em Araruna, com o bloco acadêmico e a área externa do campus"
-                className="aspect-[185/100] w-full object-cover"
-                fittingType="fill"
-              />
-              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-5 pb-5 pt-16 sm:px-7 sm:pb-7">
-                <p className="label-mono text-white/75">Campus VIII · CCTS / UEPB</p>
-                <p className="mt-1 font-heading text-xl font-bold text-white sm:text-2xl">Araruna, Paraíba</p>
+            <div className="relative min-h-[320px] overflow-hidden border border-ink/15 bg-[#e8e5dd] lg:col-span-7 lg:min-h-[440px]">
+              <ClientOnly fallback={<div className="h-full min-h-[320px] animate-pulse bg-[#e8e5dd]" />}>
+                <Suspense fallback={<div className="h-full min-h-[320px] animate-pulse bg-[#e8e5dd]" />}>
+                  <MapPanel className="h-[360px] w-full lg:h-[440px]" />
+                </Suspense>
+              </ClientOnly>
+              <div className="pointer-events-none absolute left-4 top-4 z-[500] bg-ink px-4 py-3 text-white shadow-lg">
+                <p className="label-mono text-white/65">CAMPUS VIII · UEPB</p>
+                <p className="mt-1 font-heading text-sm font-bold">Araruna, Paraíba</p>
               </div>
             </div>
 
@@ -37,7 +35,7 @@ export default function Venue({ preview = false }) {
               <div>
                 <span className="label-mono text-ink/45">03 — 06 maio 2027</span>
                 <h3 className="mt-4 font-heading text-2xl font-extrabold leading-tight text-ink sm:text-3xl">
-                  Conheça o campus que vai receber o congresso.
+                  O campus que vai receber o congresso.
                 </h3>
                 <p className="mt-4 text-[14px] leading-relaxed text-ink/65">
                   O Centro de Ciências, Tecnologia e Saúde da UEPB será o cenário dos encontros,
@@ -73,13 +71,12 @@ export default function Venue({ preview = false }) {
           <div className="mt-10 grid gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-7">
               <div className="relative overflow-hidden border border-ink/20 bg-concrete">
-                <Image
-                  src={EVENT.images.venue}
-                  alt="Vista do Campus VIII da UEPB, em Araruna, com o bloco acadêmico e a área externa do campus"
-                  className="aspect-[185/100] w-full object-cover"
-                  fittingType="fill"
-                />
-                <span className="label-mono absolute left-3 top-3 bg-ink px-3 py-2 text-white/85">
+                <ClientOnly fallback={<div className="h-[360px] animate-pulse bg-[#e8e5dd] md:h-[460px]" />}>
+                  <Suspense fallback={<div className="h-[360px] animate-pulse bg-[#e8e5dd] md:h-[460px]" />}>
+                    <MapPanel className="h-[360px] w-full md:h-[460px]" />
+                  </Suspense>
+                </ClientOnly>
+                <span className="label-mono absolute left-3 top-3 z-[500] bg-ink px-3 py-2 text-white/85">
                   Campus VIII · UEPB
                 </span>
               </div>
@@ -102,13 +99,6 @@ export default function Venue({ preview = false }) {
                   O Centro de Ciências, Tecnologia e Saúde está localizado em Araruna, no interior da Paraíba.
                   O campus será a sede das atividades presenciais do congresso.
                 </p>
-                <div className="mt-5 h-[260px] overflow-hidden border border-ink/15 sm:h-[320px]">
-                  <ClientOnly fallback={<div className="h-full w-full bg-concrete" />}>
-                    <Suspense fallback={<div className="h-full w-full bg-concrete" />}>
-                      <MapPanel />
-                    </Suspense>
-                  </ClientOnly>
-                </div>
               </div>
 
               <div className="border border-ink/15 bg-card p-5 sm:p-6">
@@ -122,7 +112,6 @@ export default function Venue({ preview = false }) {
                   ))}
                 </ul>
               </div>
-
             </div>
           </div>
         )}
