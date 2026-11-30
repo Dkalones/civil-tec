@@ -21,6 +21,7 @@ import Local from "@/routes/local";
 import Patrocinio from "@/routes/patrocinio";
 import Certificados from "@/routes/certificados";
 import FaqPage from "@/routes/faq";
+import Admin from "@/routes/admin";
 import "@/index.css";
 
 const rootRoute = createRootRoute({
@@ -41,6 +42,7 @@ const routeTree = rootRoute.addChildren([
   createRoute({ getParentRoute: () => rootRoute, path: "/patrocinio", component: Patrocinio }),
   createRoute({ getParentRoute: () => rootRoute, path: "/certificados", component: Certificados }),
   createRoute({ getParentRoute: () => rootRoute, path: "/faq", component: FaqPage }),
+  createRoute({ getParentRoute: () => rootRoute, path: "/admin", component: Admin }),
 ]);
 
 const router = createRouter({
