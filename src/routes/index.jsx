@@ -22,7 +22,7 @@ function Home() {
         <Agenda preview />
         <CallForPapers preview />
         <Tickets />
-        <Venue />
+        <Venue preview />
         <Faq />
       </main>
       <Footer />
