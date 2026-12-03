@@ -47,7 +47,7 @@ export const SPEAKERS = [
     name: "Marcelo França",
     org: "Professor e perito de carreira · Ministério Público Federal",
     area: "Engenharia Estrutural",
-    image: "/assets/palestrantes/palestrante-feed-MARCELO-FRANCA.png",
+    image: "/assets/palestrantes/marcelo-franca.webp",
     talk: "Palestra confirmada · Tema em breve",
     abstract:
       "Engenheiro Civil, Mestre em Estruturas pela Universidade Federal de Pernambuco (UFPE), professor e perito de carreira do Ministério Público Federal. Com 25 anos de experiência em consultorias e projetos na área de Engenharia Estrutural, Marcelo traz uma trajetória marcada pelo conhecimento técnico e pela contribuição à engenharia. Será uma grande oportunidade de aprendizado, troca de experiências e inspiração para os futuros profissionais da área!",
