@@ -56,18 +56,46 @@ export default function Speakers({ preview = false }) {
                     }}
                   />
                 </div>
-                <div className="flex flex-col justify-center p-6 sm:p-8 md:p-10">
-                  <p className="label-mono text-ink/45">CivilTec 2027 · Palestrante {String(index + 1).padStart(2, "0")}</p>
-                  <h3 className="mt-3 font-heading text-2xl font-bold text-ink sm:text-3xl">{speaker.name}</h3>
-                  <p className="mt-3 text-base text-ink/65">{speaker.role}</p>
-                  <p className="mt-1 text-sm leading-relaxed text-ink/55">{speaker.org}</p>
+                <div className="relative flex flex-col justify-center p-7 sm:p-9 md:p-12">
+                  <div className="mb-7 flex items-center gap-3">
+                    <span className="h-px w-8 bg-signal" />
+                    <p className="label-mono text-[10px] tracking-[0.22em] text-ink/45">
+                      CIVILTEC 2027 <span className="mx-1 text-signal">/</span> PALESTRANTE {String(index + 1).padStart(2, "0")}
+                    </p>
+                  </div>
+
+                  <h3 className="font-heading text-3xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-4xl lg:text-[2.7rem]">
+                    {speaker.name}
+                  </h3>
+
+                  <p className="mt-4 max-w-md text-lg font-medium leading-snug text-ink/75">
+                    {speaker.role}
+                  </p>
+                  <p className="mt-2 text-sm font-medium tracking-wide text-ink/45">
+                    {speaker.org}
+                  </p>
+
                   {speaker.status && (
-                    <p className="mt-6 inline-flex w-fit border-l-2 border-signal pl-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink/70">
-                      {speaker.status}
+                    <div className="mt-7 inline-flex w-fit items-center gap-2 rounded-full border border-signal/40 bg-signal/10 px-3.5 py-2">
+                      <span className="h-1.5 w-1.5 rounded-full bg-signal" />
+                      <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-ink/75">
+                        {speaker.status}
+                      </span>
+                    </div>
+                  )}
+
+                  <div className="my-7 h-px w-full max-w-md bg-ink/10" />
+
+                  {speaker.credentials && (
+                    <p className="max-w-lg text-[15px] font-semibold leading-relaxed text-ink/80">
+                      {speaker.credentials}
                     </p>
                   )}
-                  {speaker.credentials && <p className="mt-5 text-sm leading-relaxed text-ink/70">{speaker.credentials}</p>}
-                  {speaker.bio && <p className="mt-3 text-sm leading-relaxed text-ink/65">{speaker.bio}</p>}
+                  {speaker.bio && (
+                    <p className="mt-3 max-w-lg text-sm leading-[1.85] text-ink/60">
+                      {speaker.bio}
+                    </p>
+                  )}
                 </div>
               </article>
             ))}
