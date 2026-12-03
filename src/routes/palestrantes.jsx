@@ -6,7 +6,7 @@ export default function Page() {
   return (
     <div className="min-h-screen bg-background">
       <Nav />
-      <main className="pt-[60px]">
+      <main className="pt-[88px] sm:pt-24">
         <Speakers />
       </main>
       <Footer />
