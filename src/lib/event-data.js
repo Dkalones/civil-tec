@@ -44,7 +44,7 @@ export const SPEAKERS = [
     org: "UFPE · Ministério Público Federal",
     credentials: "Professor e perito de carreira do Ministério Público Federal.",
     bio: "Mestre em Estruturas pela Universidade Federal de Pernambuco (UFPE), com 25 anos de experiência em consultorias e projetos na área de Engenharia Estrutural.",
-    image: "https://raw.githubusercontent.com/Dkalones/civil-tec/main/public/assets/palestrantes/marcelo-franca.webp",
+    image: "/assets/palestrantes/marcelo%20fran%C3%A7a.jpeg",
     status: "Primeiro palestrante confirmado",
   },
 ];
