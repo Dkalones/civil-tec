@@ -9,11 +9,11 @@ export const EVENT = {
   city: "Araruna · Paraíba",
   venue: "Campus VIII · Prof.ª Maria da Penha (CCTS/UEPB)",
   address: "Av. Cel. Pedro Targino, s/n · Centro, Araruna — PB, 58233-000",
-  email: null,
+  email: "civitecuepb.pb@gmail.com",
   instagram: "@civiltec.uepb",
   instagramUrl: "https://www.instagram.com/civiltec.uepb/",
-  whatsapp: null,
-  whatsappUrl: null,
+  whatsapp: "83 99852-1803",
+  whatsappUrl: "https://wa.me/5583998521803",
   issn: "2965-789X",
   map: { lat: -6.535202, lng: -35.7324759 },
   mapsUrl:
@@ -23,7 +23,7 @@ export const EVENT = {
     concrete:
       "https://media.db.com/images/public/6afdc4a9cf978caf479dc410/130f87d26_generated_2a0ef90e.png",
     venue:
-      "https://media.db.com/images/public/6afdc4a9cf978caf479dc410/66846df81_generated_7cc8585f.png",
+      "/assets/civiltec/campus-ccts-araruna.webp",
   },
 };
 
@@ -36,7 +36,18 @@ export const PILLARS = [
   "Troca de conhecimento e experiências",
 ];
 
-export const SPEAKERS = [];
+export const SPEAKERS = [
+  {
+    id: "marcelo-franca",
+    name: "Marcelo França",
+    role: "Engenheiro Civil · Mestre em Estruturas",
+    org: "UFPE · Ministério Público Federal",
+    credentials: "Professor e perito de carreira do Ministério Público Federal.",
+    bio: "Mestre em Estruturas pela Universidade Federal de Pernambuco (UFPE), com 25 anos de experiência em consultorias e projetos na área de Engenharia Estrutural.",
+    image: "/assets/palestrantes/marcelo%20fran%C3%A7a.jpeg",
+    status: "Primeiro palestrante confirmado",
+  },
+];
 
 export const AGENDA_DAYS = [
   { id: "dia-1", label: "Dia 1", date: "03 mai" },
@@ -55,6 +66,9 @@ export const AGENDA_TYPES = [
 ];
 
 export const AGENDA = [];
+
+// Cadastro dos minicursos será preenchido com as informações oficiais da organização.
+export const MINICOURSES = [];
 
 export const TICKETS = [];
 
@@ -75,11 +89,11 @@ export const FAQ = [
   },
   {
     q: "Posso pedir reembolso?",
-    a: "Cancelamentos até 15 dias antes da abertura têm reembolso integral. Depois desse prazo, a inscrição pode ser transferida para outra pessoa até 48 horas antes do evento.",
+    a: "Pela política padrão da Sympla, o comprador pode solicitar o cancelamento e o reembolso em até 7 dias corridos a partir da data da compra. A solicitação deve ser feita diretamente pela conta Sympla, em “Meus Ingressos”, seguindo as orientações da plataforma.",
   },
   {
     q: "Há alimentação no local?",
-    a: "O campus tem refeitório e lanchonetes com preços acessíveis. Nos eventos sociais, a comida está incluída na atividade.",
+    a: "O campus conta com refeitório e lanchonetes com preços acessíveis. Também há restaurantes nas proximidades.",
   },
   {
     q: "Como funciona o credenciamento?",
@@ -87,7 +101,7 @@ export const FAQ = [
   },
   {
     q: "As vagas de minicurso são garantidas?",
-    a: "Não. Cada minicurso tem de 25 a 40 vagas e a escolha é feita por ordem de chegada no momento do credenciamento, com prioridade para quem tem o plano com minicurso.",
+    a: "Não. Cada minicurso oferece 25 vagas. A escolha é feita por ordem de chegada no momento do credenciamento, com prioridade para quem tem o plano com minicurso.",
   },
   {
     q: "Posso submeter trabalho sem estar inscrito?",
