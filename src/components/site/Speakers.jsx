@@ -26,10 +26,13 @@ export default function Speakers({ preview = false }) {
           <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5 lg:grid-cols-4">
             {(preview ? SPEAKERS.slice(0, 3) : SPEAKERS).map((speaker) => (
               <article key={speaker.id} className="overflow-hidden border border-ink/15 bg-card">
-                <img src="/brand/speaker-placeholder.svg" alt="Silhueta ilustrativa para foto do palestrante" className="aspect-[4/4.5] w-full object-cover" loading="eager" decoding="async" />
+                <img src={speaker.image || "/brand/speaker-placeholder.svg"} alt={`Retrato de ${speaker.name}`} className="aspect-[4/4.5] w-full object-cover object-top" loading="eager" decoding="async" />
                 <div className="p-5">
                 <p className="font-heading text-lg font-bold text-ink">{speaker.name}</p>
-                <p className="mt-2 text-sm text-ink/60">{speaker.org}</p>
+                <p className="mt-2 text-sm text-ink/60">{speaker.role}</p>
+                <p className="mt-1 text-xs leading-relaxed text-ink/55">{speaker.org}</p>
+                {speaker.status && <p className="mt-4 inline-flex border-l-2 border-signal pl-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/70">{speaker.status}</p>}
+                {speaker.bio && <p className="mt-3 text-xs leading-relaxed text-ink/65">{speaker.bio}</p>}
                 </div>
               </article>
             ))}

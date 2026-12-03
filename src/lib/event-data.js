@@ -36,7 +36,18 @@ export const PILLARS = [
   "Troca de conhecimento e experiências",
 ];
 
-export const SPEAKERS = [];
+export const SPEAKERS = [
+  {
+    id: "marcelo-franca",
+    name: "Marcelo França",
+    role: "Engenheiro Civil · Mestre em Estruturas",
+    org: "UFPE · Ministério Público Federal",
+    credentials: "Professor e perito de carreira do Ministério Público Federal.",
+    bio: "Mestre em Estruturas pela Universidade Federal de Pernambuco (UFPE), com 25 anos de experiência em consultorias e projetos na área de Engenharia Estrutural.",
+    image: "/assets/palestrantes/marcelo-franca.webp",
+    status: "Primeiro palestrante confirmado",
+  },
+];
 
 export const AGENDA_DAYS = [
   { id: "dia-1", label: "Dia 1", date: "03 mai" },
