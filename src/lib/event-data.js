@@ -54,7 +54,7 @@ export const SPEAKERS = [
     org: "UFCG · UFPB · UFPE",
     credentials: "Professora da UFCG, orientadora de mestrado e doutorado e líder do grupo de pesquisa Estruturas e Materiais.",
     bio: "Engenheira Civil pela UFPB, mestre em Engenharia Urbana e doutora em Engenharia Civil pela UFPE. Realizou um ano de experiência acadêmica na University of Illinois, nos Estados Unidos. Também atua como vice-coordenadora do GT Argamassa da ANTAC (2026–2028).",
-    image: "/assets/palestrantes/aline-nobrega.jpg",
+    image: "/assets/palestrantes/foto-ana-maria-nobrega.svg",
     status: "Segunda palestrante confirmada",
   },
 ];
