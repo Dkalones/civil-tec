@@ -64,7 +64,7 @@ export const SPEAKERS = [
     org: "Concresolo · Copesolos",
     credentials: "MBA em Gestão Empresarial pela FGV e premiado pela Fundação Getulio Vargas.",
     bio: "Engenheiro Civil pela UFPB, mestre em Geotecnia pela USP e doutor em Engenharia Civil pela UFPE. Atua como diretor técnico da Concresolo Consultoria em Concreto e Solos e da Copesolo Estacas e Fundações, nas áreas de concretos, solos, estacas e fundações.",
-    image: "/assets/palestrantes/WhatsApp%20Image%202026-12-02%20at%205.06.00%20PM.jpeg",
+    image: "/assets/palestrantes/foto%20wilson%20cartaxo.jpeg",
     status: "Terceiro palestrante confirmado",
   },
 ];
