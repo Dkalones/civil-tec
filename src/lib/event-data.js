@@ -57,6 +57,16 @@ export const SPEAKERS = [
     image: "/assets/palestrantes/foto-ana-maria-nobrega.svg",
     status: "Segunda palestrante confirmada",
   },
+  {
+    id: "wilson-cartaxo",
+    name: "Wilson Cartaxo",
+    role: "Engenheiro Civil · Doutor em Engenharia Civil",
+    org: "Concresolo · Copesolos",
+    credentials: "Mestre em Geotecnia pela USP e MBA em Gestão Empresarial pela FGV.",
+    bio: "Diretor técnico da Concresolo e da Copesolos, com atuação em concretos, solos, estacas e fundações.",
+    image: "/assets/palestrantes/WhatsApp%20Image%202026-12-02%20at%205.06.00%20PM.jpeg",
+    status: "Terceiro palestrante confirmado",
+  },
 ];
 
 export const AGENDA_DAYS = [
