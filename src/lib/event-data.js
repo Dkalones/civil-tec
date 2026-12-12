@@ -67,6 +67,16 @@ export const SPEAKERS = [
     image: "/assets/palestrantes/foto%20wilson%20cartaxo.jpeg",
     status: "Terceiro palestrante confirmado",
   },
+  {
+    id: "cicero-fellipe-diniz-de-santana",
+    name: "Cícero Fellipe Diniz de Santana",
+    role: "Engenheiro Sanitarista e Ambiental · Doutor em Engenharia Civil e Ambiental",
+    org: "UFCG · CCTA · LIDAS",
+    credentials: "Professor da UFCG, campus Pombal, e coordenador do Laboratório de Inteligência de Dados Aplicada à Sustentabilidade (LIDAS).",
+    bio: "Engenheiro Sanitarista e Ambiental pela Universidade Estadual da Paraíba (UEPB), especialista em Engenharia de Segurança do Trabalho, mestre e doutor em Engenharia Civil e Ambiental pela Universidade Federal de Campina Grande (UFCG). Possui experiência em ensino, pesquisa, extensão e desenvolvimento de projetos nas áreas de recursos hídricos, hidrologia, geotecnologias, inteligência artificial, ciência de dados, planejamento urbano e sustentabilidade.",
+    image: "/assets/palestrantes/card-cicero-fellipe-santana.png",
+    status: "Quarto palestrante confirmado",
+  },
 ];
 
 export const AGENDA_DAYS = [
