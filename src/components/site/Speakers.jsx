@@ -49,7 +49,7 @@ export default function Speakers({ preview = false }) {
                       const image = event.currentTarget;
                       if (!image.dataset.fallback) {
                         image.dataset.fallback = "true";
-                        image.src = "/assets/palestrantes/marcelo%20fran%C3%A7a.jpeg";
+                        image.src = "/brand/speaker-placeholder.svg";
                       } else {
                         image.src = "/brand/speaker-placeholder.svg";
                       }
