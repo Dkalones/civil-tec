@@ -42,7 +42,7 @@ export default function Speakers({ preview = false }) {
                   <img
                     src={speaker.image || "/brand/speaker-placeholder.svg"}
                     alt={`Retrato de ${speaker.name}`}
-                    className="absolute inset-0 h-full w-full object-cover object-top"
+                    className={`absolute inset-0 h-full w-full object-cover object-top ${speaker.id === "cicero-fellipe-diniz-de-santana" ? "scale-[1.12] origin-top" : ""}` }
                     loading={index === 0 ? "eager" : "lazy"}
                     decoding="async"
                     onError={(event) => {
