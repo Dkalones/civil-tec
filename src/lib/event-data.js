@@ -73,7 +73,7 @@ export const SPEAKERS = [
     role: "Engenheiro Sanitarista e Ambiental · Doutor em Engenharia Civil e Ambiental",
     org: "UFCG · CCTA · LIDAS",
     credentials: "Professor da UFCG, campus Pombal, e coordenador do Laboratório de Inteligência de Dados Aplicada à Sustentabilidade (LIDAS).",
-    bio: "Engenheiro Sanitarista e Ambiental pela Universidade Estadual da Paraíba (UEPB), especialista em Engenharia de Segurança do Trabalho, mestre e doutor em Engenharia Civil e Ambiental pela Universidade Federal de Campina Grande (UFCG). Possui experiência em ensino, pesquisa, extensão e desenvolvimento de projetos nas áreas de recursos hídricos, hidrologia, geotecnologias, inteligência artificial, ciência de dados, planejamento urbano e sustentabilidade.",
+    bio: "Engenheiro Sanitarista e Ambiental pela UEPB, especialista em Engenharia de Segurança do Trabalho, mestre e doutor em Engenharia Civil e Ambiental pela UFCG. É professor da UFCG, campus Pombal, e coordenador do LIDAS, com atuação em recursos hídricos, geotecnologias, inteligência artificial e sustentabilidade.",
     image: "/assets/palestrantes/card-cicero-fellipe-santana.png",
     status: "Quarto palestrante confirmado",
   },
