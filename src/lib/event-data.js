@@ -77,6 +77,16 @@ export const SPEAKERS = [
     image: "/assets/palestrantes/card-cicero-fellipe-santana.png",
     status: "Quarto palestrante confirmado",
   },
+  {
+    id: "luara-lopes",
+    name: "Luara Lopes",
+    role: "Engenheira Civil · Doutora em Engenharia Civil",
+    org: "UFBA · UFPB · ARCE-UFPB",
+    credentials: "Professora Adjunta da UFPB, coordenadora do grupo ARCE-UFPB, da Célula BIM da UFPB e do laboratório MIMEE.",
+    bio: "Engenheira Civil pela UFBA, mestre e doutora em Engenharia Civil pela mesma instituição, com experiências acadêmicas na Western Kentucky University e na Universidade de Purdue. Atua em Construção 4.0, BIM, transformação digital, construção enxuta e gestão sustentável de obras.",
+    image: "/assets/palestrantes/Captura%20de%20tela%202026-12-15%20163150.png",
+    status: "Quinta palestrante confirmada",
+  },
 ];
 
 export const AGENDA_DAYS = [
