@@ -87,6 +87,16 @@ export const SPEAKERS = [
     image: "/assets/palestrantes/Captura%20de%20tela%202026-12-15%20163150.png",
     status: "Quinta palestrante confirmada",
   },
+  {
+    id: "andre-agra",
+    name: "André Agra",
+    role: "Engenheiro Civil · Mestre em Engenharia de Transportes",
+    org: "UFPB · TCE-PB",
+    credentials: "Auditor de Controle Externo do Tribunal de Contas do Estado da Paraíba e professor de pós-graduação.",
+    bio: "Engenheiro Civil e mestre em Engenharia de Transportes pela UFPB, mestre em Ciências das Religiões e doutorando em Administração Pública e Gênero pela Universidade de Salamanca. Possui experiência internacional em Cidades Inteligentes e atuação na gestão pública de Campina Grande, com passagem pelas Secretarias de Obras e de Planejamento, Gestão e Transparência.",
+    image: "/assets/palestrantes/andre-agra.webp",
+    status: "Sexto palestrante confirmado",
+  },
 ];
 
 export const AGENDA_DAYS = [
