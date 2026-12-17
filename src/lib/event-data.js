@@ -88,16 +88,6 @@ export const SPEAKERS = [
     status: "Quinta palestrante confirmada",
   },
   {
-    id: "lara-pereira",
-    name: "Lara Pereira",
-    role: "Engenheira Civil · Mestre e doutoranda em Engenharia Civil e Ambiental",
-    org: "UNIFSM · UFCG",
-    credentials: "Experiência na docência do ensino superior e atuação em pesquisas sobre infraestrutura de transportes.",
-    bio: "Engenheira Civil pelo Centro Universitário Santa Maria (UNIFSM), mestre e doutoranda em Engenharia Civil e Ambiental pela Universidade Federal de Campina Grande (UFCG). Desenvolve pesquisas com ênfase em geotecnia, pavimentação, ligantes e misturas asfálticas, reciclagem de pavimentos e sustentabilidade. Sua atuação busca soluções tecnológicas inovadoras que integram engenharia, economia circular e valorização de resíduos para uma infraestrutura rodoviária mais sustentável.",
-    image: "/brand/speaker-placeholder.svg",
-    status: "Sétima palestrante confirmada",
-  },
-  {
     id: "andre-agra",
     name: "André Agra",
     role: "Engenheiro Civil · Mestre em Engenharia de Transportes",
@@ -106,6 +96,16 @@ export const SPEAKERS = [
     bio: "Engenheiro Civil e mestre em Engenharia de Transportes pela UFPB, mestre em Ciências das Religiões e doutorando em Administração Pública e Gênero pela Universidade de Salamanca. Possui experiência internacional em Cidades Inteligentes e atuação na gestão pública de Campina Grande, com passagem pelas Secretarias de Obras e de Planejamento, Gestão e Transparência.",
     image: "/assets/palestrantes/andr%C3%A9.png",
     status: "Sexto palestrante confirmado",
+  },
+  {
+    id: "lara-pereira",
+    name: "Lara Pereira",
+    role: "Engenheira Civil · Mestre e doutoranda em Engenharia Civil e Ambiental",
+    org: "UNIFSM · UFCG",
+    credentials: "Experiência na docência do ensino superior e atuação em pesquisas sobre infraestrutura de transportes.",
+    bio: "Engenheira Civil pelo Centro Universitário Santa Maria (UNIFSM), mestre e doutoranda em Engenharia Civil e Ambiental pela Universidade Federal de Campina Grande (UFCG). Desenvolve pesquisas com ênfase em geotecnia, pavimentação, ligantes e misturas asfálticas, reciclagem de pavimentos e sustentabilidade. Sua atuação busca soluções tecnológicas inovadoras que integram engenharia, economia circular e valorização de resíduos para uma infraestrutura rodoviária mais sustentável.",
+    image: "/assets/palestrantes/lara.png",
+    status: "Sétima palestrante confirmada",
   },
 ];
 
