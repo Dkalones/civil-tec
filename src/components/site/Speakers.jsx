@@ -1,10 +1,27 @@
 import { Link } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { SPEAKERS } from "@/lib/event-data";
 import SectionHeading from "@/components/site/SectionHeading";
 
 export default function Speakers({ preview = false }) {
-  const visibleSpeakers = preview ? SPEAKERS.slice(0, 3) : SPEAKERS;
+  const [rotation, setRotation] = useState(0);
+
+  useEffect(() => {
+    if (!preview || SPEAKERS.length <= 3) return undefined;
+
+    const interval = window.setInterval(() => {
+      setRotation((current) => (current + 1) % SPEAKERS.length);
+    }, 6000);
+
+    return () => window.clearInterval(interval);
+  }, [preview]);
+
+  const visibleSpeakers = preview
+    ? Array.from({ length: Math.min(3, SPEAKERS.length) }, (_, index) =>
+        SPEAKERS[(rotation + index) % SPEAKERS.length],
+      )
+    : SPEAKERS;
 
   return (
     <section id="palestrantes" className="scroll-mt-24 border-t border-ink/10 bg-concrete/45">
