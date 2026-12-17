@@ -94,7 +94,7 @@ export const SPEAKERS = [
     org: "UFPB · TCE-PB",
     credentials: "Auditor de Controle Externo do Tribunal de Contas do Estado da Paraíba e professor de pós-graduação.",
     bio: "Engenheiro Civil e mestre em Engenharia de Transportes pela UFPB, mestre em Ciências das Religiões e doutorando em Administração Pública e Gênero pela Universidade de Salamanca. Possui experiência internacional em Cidades Inteligentes e atuação na gestão pública de Campina Grande, com passagem pelas Secretarias de Obras e de Planejamento, Gestão e Transparência.",
-    image: "/assets/palestrantes/andre-agra.webp",
+    image: "/assets/palestrantes/andr%C3%A9.png",
     status: "Sexto palestrante confirmado",
   },
 ];
