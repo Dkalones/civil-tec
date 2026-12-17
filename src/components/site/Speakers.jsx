@@ -1,27 +1,28 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { SPEAKERS } from "@/lib/event-data";
 import SectionHeading from "@/components/site/SectionHeading";
 
 export default function Speakers({ preview = false }) {
-  const [rotation, setRotation] = useState(0);
+  const [activeSpeaker, setActiveSpeaker] = useState(0);
 
   useEffect(() => {
-    if (!preview || SPEAKERS.length <= 3) return undefined;
+    if (!preview || SPEAKERS.length <= 1) return undefined;
 
     const interval = window.setInterval(() => {
-      setRotation((current) => (current + 1) % SPEAKERS.length);
+      setActiveSpeaker((current) => (current + 1) % SPEAKERS.length);
     }, 6000);
 
     return () => window.clearInterval(interval);
   }, [preview]);
 
-  const visibleSpeakers = preview
-    ? Array.from({ length: Math.min(3, SPEAKERS.length) }, (_, index) =>
-        SPEAKERS[(rotation + index) % SPEAKERS.length],
-      )
-    : SPEAKERS;
+  const goToPrevious = () =>
+    setActiveSpeaker((current) => (current - 1 + SPEAKERS.length) % SPEAKERS.length);
+  const goToNext = () =>
+    setActiveSpeaker((current) => (current + 1) % SPEAKERS.length);
+
+  const visibleSpeakers = preview ? [SPEAKERS[activeSpeaker]] : SPEAKERS;
 
   return (
     <section id="palestrantes" className="scroll-mt-24 border-t border-ink/10 bg-concrete/45">
@@ -116,6 +117,30 @@ export default function Speakers({ preview = false }) {
                 </div>
               </article>
             ))}
+            {preview && SPEAKERS.length > 1 && (
+              <div className="flex items-center justify-between gap-4 pt-1">
+                <div className="flex items-center gap-2" aria-label="Selecionar palestrante">
+                  {SPEAKERS.map((speaker, index) => (
+                    <button
+                      key={speaker.id}
+                      type="button"
+                      onClick={() => setActiveSpeaker(index)}
+                      aria-label={`Mostrar ${speaker.name}`}
+                      aria-current={activeSpeaker === index ? "true" : undefined}
+                      className={`h-2 rounded-full transition-all ${activeSpeaker === index ? "w-8 bg-signal" : "w-2 bg-ink/20 hover:bg-ink/45"}`}
+                    />
+                  ))}
+                </div>
+                <div className="flex items-center gap-2">
+                  <button type="button" onClick={goToPrevious} aria-label="Palestrante anterior" className="flex h-10 w-10 items-center justify-center border border-ink/20 text-ink transition hover:border-signal hover:bg-signal/10">
+                    <ChevronLeft className="h-5 w-5" />
+                  </button>
+                  <button type="button" onClick={goToNext} aria-label="Próximo palestrante" className="flex h-10 w-10 items-center justify-center border border-ink/20 text-ink transition hover:border-signal hover:bg-signal/10">
+                    <ChevronRight className="h-5 w-5" />
+                  </button>
+                </div>
+              </div>
+            )}
           </div>
         ) : (
           <div className="mt-12">
