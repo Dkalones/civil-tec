@@ -58,9 +58,18 @@ export default function Speakers() {
                 <span className="absolute left-3 top-3 font-mono text-[10px] tracking-[0.2em] text-ink/40">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="absolute inset-0 grid place-items-center font-heading text-[clamp(2rem,4vw,2.8rem)] font-extrabold tracking-tight text-ink/30 transition group-hover:text-ink/60">
-                  {initials(s.name)}
-                </span>
+                {s.image ? (
+                  <img
+                    src={s.image}
+                    alt={s.name}
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                  />
+                ) : (
+                  <span className="absolute inset-0 grid place-items-center font-heading text-[clamp(2rem,4vw,2.8rem)] font-extrabold tracking-tight text-ink/30 transition group-hover:text-ink/60">
+                    {initials(s.name)}
+                  </span>
+                )}
                 <span className="absolute inset-x-0 bottom-0 translate-y-full bg-signal p-3 transition-transform duration-300 group-hover:translate-y-0">
                   <span className="block font-heading text-[12px] font-bold leading-snug text-ink line-clamp-2">
                     {s.talk}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Ilustração de profissional da engenharia com capacete de segurança">
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8c6d00" stroke-opacity=".22" stroke-width="1"/></pattern>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#edbd20"/></pattern>
+ <pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><rect width="5" height="16" fill="#171715"/></pattern>
+</defs>
+<rect width="600" height="720" fill="#edbd20"/>
+<rect width="600" height="720" fill="url(#grid)"/>
+<g fill="none" stroke="#171715" stroke-opacity=".58"><circle cx="300" cy="275" r="220" stroke-width="2"/><circle cx="300" cy="275" r="190" stroke-width="1.5" stroke-dasharray="2 9"/><path d="M20 275H580M300 18V550" stroke-dasharray="5 7"/></g>
+<g fill="#171715" opacity=".8"><path d="M38 100h12m-6-8v500m-6-470h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12" stroke="#171715" stroke-width="2"/><path d="M550 100h12m-6-8v500m-6-470h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12m-12 48h12" stroke="#171715" stroke-width="2"/></g>
+<g fill="none" stroke="#171715" stroke-width="2"><circle cx="78" cy="92" r="12"/><path d="M78 72v40M58 92h40"/><circle cx="522" cy="92" r="12"/><path d="M522 72v40M502 92h40"/></g>
+<!-- shoulders and torso -->
+<path d="M60 720c10-130 73-185 174-211l66 58 66-58c101 26 164 81 174 211z" fill="#171715"/>
+<path d="M60 720c10-130 73-185 174-211l66 58 66-58c101 26 164 81 174 211z" fill="url(#dots)"/>
+<path d="M234 506l66 61 66-61 30 19-30 195H234l-30-195z" fill="#edbd20"/>
+<path d="M248 526l52 49 52-49-12 194h-80z" fill="#171715"/>
+<path d="M248 526l52 49 52-49" fill="none" stroke="#edbd20" stroke-width="4"/>
+<path d="M214 512l-24 208m196-208 24 208" stroke="#edbd20" stroke-width="28" fill="none"/>
+<path d="M60 650h480v25H60z" fill="#edbd20"/>
+<!-- neck and head -->
+<path d="M250 430h100v104c-17 22-83 22-100 0z" fill="#171715"/>
+<path d="M202 285c0-91 39-142 98-142s98 51 98 142v80c0 83-48 140-98 140s-98-57-98-140z" fill="#171715"/>
+<ellipse cx="198" cy="355" rx="15" ry="30" fill="#171715"/><ellipse cx="402" cy="355" rx="15" ry="30" fill="#171715"/>
+<!-- hard hat -->
+<path d="M190 286c0-104 40-160 110-160s110 56 110 160v13H190z" fill="#171715"/>
+<path d="M176 287c0-11 10-20 23-20h202c13 0 23 9 23 20s-10 18-23 18H199c-13 0-23-7-23-18z" fill="#171715"/>
+<path d="M283 128v135m34-135v135" stroke="#4b4b47" stroke-width="4" fill="none"/>
+<path d="M176 306c64 12 184 12 248 0" stroke="#edbd20" stroke-width="4" fill="none"/>
+<!-- vest details -->
+<path d="M214 512l-22 138m194-138 22 138" stroke="#171715" stroke-opacity=".55" stroke-width="4" fill="none"/>
+<path d="M0 680h600v40H0z" fill="#edbd20"/>
+<path d="M0 680h600v40H0z" fill="url(#hatch)"/>
+</svg>
