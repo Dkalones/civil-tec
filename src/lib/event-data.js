@@ -103,7 +103,7 @@ export const SPEAKERS = [
     role: "Engenheira Civil · Mestre e doutoranda em Engenharia Civil e Ambiental",
     org: "UNIFSM · UFCG",
     credentials: "Experiência na docência do ensino superior e atuação em pesquisas sobre infraestrutura de transportes.",
-    bio: "Engenheira Civil pelo Centro Universitário Santa Maria (UNIFSM), mestre e doutoranda em Engenharia Civil e Ambiental pela Universidade Federal de Campina Grande (UFCG). Desenvolve pesquisas com ênfase em geotecnia, pavimentação, ligantes e misturas asfálticas, reciclagem de pavimentos e sustentabilidade. Sua atuação busca soluções tecnológicas inovadoras que integram engenharia, economia circular e valorização de resíduos para uma infraestrutura rodoviária mais sustentável.",
+    bio: "Engenheira Civil pelo UNIFSM, mestre e doutoranda em Engenharia Civil e Ambiental pela UFCG. Atua na docência e pesquisa em infraestrutura de transportes, geotecnia e pavimentação, com foco em soluções sustentáveis e inovação na engenharia rodoviária.",
     image: "/assets/palestrantes/lara.png",
     status: "Sétima palestrante confirmada",
   },
