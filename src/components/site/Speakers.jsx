@@ -26,6 +26,9 @@ export default function Speakers({ preview = false }) {
 
   return (
     <section id="palestrantes" className="scroll-mt-24 border-t border-ink/10 bg-concrete/45">
+      {preview && (
+        <style>{`@keyframes speakerFade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }`}</style>
+      )}
       <div className="mx-auto w-full max-w-[1240px] px-5 py-16 sm:px-8 md:py-24">
         <SectionHeading
           index="03"
@@ -54,7 +57,7 @@ export default function Speakers({ preview = false }) {
             {visibleSpeakers.map((speaker, index) => (
               <article
                 key={speaker.id}
-                className="grid w-full max-w-[920px] overflow-hidden border border-ink/15 bg-card shadow-sm md:grid-cols-[minmax(260px,360px)_1fr]"
+                className={`grid w-full max-w-[920px] overflow-hidden border border-ink/15 bg-card shadow-sm md:grid-cols-[minmax(260px,360px)_1fr] ${preview ? "motion-safe:animate-[speakerFade_700ms_cubic-bezier(0.22,1,0.36,1)]" : ""}`}
               >
                 <div className="relative min-h-[300px] bg-[#e8e5df] md:min-h-[420px]">
                   <img
