@@ -98,6 +98,16 @@ export const SPEAKERS = [
     status: "Sexto palestrante confirmado",
   },
   {
+    id: "ana-leticia",
+    name: "Ana Letícia",
+    role: "Engenheira Civil · Mestre em Engenharia Civil e Ambiental · Doutoranda em Engenharia Civil",
+    org: "UFCG · UFPE",
+    credentials: "Mestre em Engenharia Civil e Ambiental pela Universidade Federal de Campina Grande (UFCG) e doutoranda em Engenharia Civil pela Universidade Federal de Pernambuco (UFPE), na área de Transportes e Gestão das Infraestruturas Urbanas.",
+    bio: "Possui experiência acadêmica e profissional nas áreas de mobilidade urbana sustentável, planejamento urbano, políticas públicas e engenharia de transportes. Atua em pesquisas relacionadas aos Objetivos de Desenvolvimento Sustentável (ODS) e à Agenda 2030, participando de projetos de pesquisa do CNPq voltados aos desafios da mobilidade nas cidades brasileiras. Sua trajetória inclui experiências em projetos de requalificação de encostas urbanas, aeroportos, CAD/BIM e gestão e supervisão de projetos de engenharia, com destaque para sua atuação no Projeto de Integração do Rio São Francisco.",
+    image: "/assets/palestrantes/ana%20leticia.png",
+    status: "Oitava palestrante confirmada",
+  },
+  {
     id: "lara-pereira",
     name: "Lara Pereira",
     role: "Engenheira Civil · Mestre e doutoranda em Engenharia Civil e Ambiental",
